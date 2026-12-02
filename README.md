@@ -49,27 +49,25 @@ For decryption, the transformations are reversed in order and each operation is 
 
 ## Running the Program
 
-Run the Python file:
+Open a terminal in the project folder and start Python:
 
-```text
-python ciphers.py
+```bash
+python
 ```
 
-Choose either:
+Then import and use the functions:
 
-```text
-E
+```python
+from cipher import Shift, Rotate, Duplicate, unduplicate, Swap
+
+print(Shift("HORSE", "H", 0, 1))     # IORSE
+print(Rotate("R", 1, "HORSE"))       # EHORS
+print(Duplicate("HORSE", 0, 2))      # HHHORSE
+print(unduplicate("HHHORSE", 0, 2))  # HORSE
+print(Swap("HORSE", 0, 4))           # EORSH
 ```
 
-to encrypt a message or:
-
-```text
-D
-```
-
-to decrypt a message.
-
-Then enter the message and the transformation operations when prompted.
+To reverse a sequence, apply the inverse operations manually in reverse order.
 
 ## Author
 
